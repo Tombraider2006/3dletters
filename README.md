@@ -335,7 +335,7 @@ pip install ezdxf shapely trimesh numpy mapbox_earcut networkx lxml pyinstaller
 
 Шаг 3. Компиляция в режим --onedir (без ошибок временных папок)
 
-1. В командной строке перейдите в папку с исходником и запустите сборку:cmd
+1. В командной строке перейдите в папку с исходником и запустите сборку:
 
 ```
 cd /d C:\3D_Macros
@@ -356,13 +356,13 @@ pyinstaller --onedir --noconsole --hidden-import=networkx --hidden-import=mapbox
 Шаг 5. Проверка пути в макросе CorelDRAW
 
 Убедитесь, что в редакторе макросов CorelDRAW (Alt + F11 -> GlobalMacros -> основной модуль ExportLettersTo3D) в начале Части 2 прописан актуальный путь внутри папки:
-vba
+```
 Const ENGINE_EXE As String = "C:\3D_Macros\LettersEngine\LettersEngine.exe"
-Используйте код с осторожностью.
+```
 
 Как пересобирать программу после будущих правок кода
 
-Если вы измените любую строку в C:\3D_Macros\LettersEngine.py:
-1. Удалите старую папку C:\3D_Macros\LettersEngine.
+Если вы измените любую строку в `C:\3D_Macros\LettersEngine.py`:
+1. Удалите старую папку `C:\3D_Macros\LettersEngine`.
 2. Снова выполните команду компиляции из Шага 3 и скопируйте новую папку из dist\LettersEngine в C:\3D_Macros\. Макрос в CorelDRAW менять при этом не нужно.
 
